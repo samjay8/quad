@@ -1,6 +1,6 @@
 package piscine
 
-import "fmt"
+import "github.com/01-edu/z01"
 
 func QuadD(x, y int) {
 	if x <= 0 || y <= 0 {
@@ -16,17 +16,17 @@ func QuadD(x, y int) {
 			Right := col == x-1
 
 			if (Top && Left) || (Bot && Left) {
-				fmt.Print("A")
+				z01.PrintRune('A')
 			} else if (Top && Right) || (Bot && Right) {
-				fmt.Print("C")
+				z01.PrintRune('C')
 			} else if Top || Bot {
-				fmt.Print("B")
+				z01.PrintRune('B')
 			} else if Left || Right {
-				fmt.Print("B")
+				z01.PrintRune('B')
 			} else {
-				fmt.Print(" ")
+				z01.PrintRune(' ')
 			}
 		}
-		fmt.Println()
+		z01.PrintRune('\n')
 	}
 }

@@ -1,6 +1,6 @@
 package piscine
 
-import "fmt"
+import "github.com/01-edu/z01"
 
 func QuadA(x, y int) {
 	if x <= 0 || y <= 0 {
@@ -17,15 +17,15 @@ func QuadA(x, y int) {
 
 			if (Top && Left) || (Top && Right) ||
 				(Bot && Left) || (Bot && Right) {
-				fmt.Print("o")
+				z01.PrintRune('o')
 			} else if Top || Bot {
-				fmt.Print("-")
+				z01.PrintRune('-')
 			} else if Left || Right {
-				fmt.Print("|")
+				z01.PrintRune('|')
 			} else {
-				fmt.Print(" ")
+				z01.PrintRune(' ')
 			}
 		}
-		fmt.Println()
+		z01.PrintRune('\n')
 	}
 }
