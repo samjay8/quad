@@ -10,17 +10,17 @@ func QuadA(x, y int) {
 	for row := 0; row < y; row++ {
 		for col := 0; col < x; col++ {
 
-			isTop := row == 0
-			isBot := row == y-1
-			isLeft := col == 0
-			isRight := col == x-1
+			Top := row == 0
+			Bot := row == y-1
+			Left := col == 0
+			Right := col == x-1
 
-			if (isTop && isLeft) || (isTop && isRight) ||
-				(isBot && isLeft) || (isBot && isRight) {
+			if (Top && Left) || (Top && Right) ||
+				(Bot && Left) || (Bot && Right) {
 				fmt.Print("o")
-			} else if isTop || isBot {
+			} else if Top || Bot {
 				fmt.Print("-")
-			} else if isLeft || isRight {
+			} else if Left || Right {
 				fmt.Print("|")
 			} else {
 				fmt.Print(" ")
